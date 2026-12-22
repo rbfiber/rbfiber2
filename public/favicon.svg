@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <ellipse cx="32" cy="30" rx="29" ry="11" transform="rotate(-26 32 30)" fill="none" stroke="#888" stroke-width="3.5"/>
+  <circle cx="32" cy="29" r="23" fill="#c90b11"/>
+  <path d="M10 27c9-6 35-6 44 2v8c-10-6-35-7-44-1z" fill="#fff"/>
+  <text x="13" y="36" fill="#cf0b12" font-family="Arial,Helvetica,sans-serif" font-size="18" font-style="italic" font-weight="900" letter-spacing="-2">RB</text>
+</svg>
