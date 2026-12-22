@@ -19,7 +19,7 @@ npm run build
 npm run preview
 ```
 
-Publish the contents of dist at the domain root on a host that serves directory index.html files. The included build is ready to preview. Set SITE_URL to your public origin before rebuilding to generate canonical URLs and the sitemap. Never open dist via file URLs.
+Publish the contents of dist at the domain root on a host that serves directory index.html files. The build defaults to `https://rbfiber.vercel.app` for canonical URLs, structured data and the sitemap. Set `SITE_URL` to a different public origin before rebuilding if your production domain changes. Never open dist via file URLs.
 
 ## Editing
 

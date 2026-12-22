@@ -85,7 +85,7 @@ try {
   if (new Set(descriptions).size !== descriptions.length) throw new Error('SEO page descriptions must be unique')
   if (new Set(paths).size !== paths.length) throw new Error('Static page routes must be unique')
 
-  const origin = normalizeOrigin(process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL)
+  const origin = normalizeOrigin(process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || 'https://rbfiber.vercel.app')
   for (const route of routeEntries) {
     const rendered = renderPage(route.path)
     const pageHtml = setRouteMetadata(htmlShell, route, rendered, origin)
